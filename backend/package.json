@@ -3,6 +3,7 @@
     "dev": "nodemon index.js",
     "start": "nodemon index.js"
   },
+  "type": "module",
   "dependencies": {
     "bcrypt": "^6.0.0",
     "cloudinary": "^2.10.0",
