@@ -4,7 +4,7 @@ import cookieParser from "cookie-parser";
 import clientsCrud from "./src/routes/client/client.js";
 import registerC from "./src/routes/client/regusterC.js";
 import loginC from "./src/routes/client/loginC.js";
-import adminCrud from "./src/routes/admin";
+import adminCrud from "./src/routes/admin.js";
 import registerA from "./src/routes/admins/registerA.js";
 import loginA from "./src/routes/admins/loginA.js"
 

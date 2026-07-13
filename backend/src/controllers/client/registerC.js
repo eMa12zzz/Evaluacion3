@@ -1,7 +1,7 @@
 import nodemailer from "nodemailer"
 import crypto from "crypto"
 import jsonwebtoken from "jsonwebtoken"
-import bcrypt from "bycript"
+import bcrypt from "bcrypt"
 
 import clientsM from "../../models/clients.js"
 

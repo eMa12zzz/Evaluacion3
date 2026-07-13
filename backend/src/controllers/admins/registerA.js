@@ -1,7 +1,7 @@
 import nodemailer from "nodemailer"
 import crypto from "crypto"
 import jsonwebtoken from "jsonwebtoken"
-import bcrypt from "bycript"
+import bcrypt from "bcrypt"
 
 import adminM from "../../models/admins.js"
 
@@ -76,8 +76,8 @@ registerA.register = async (req,res) => {
         console.log(error);
         return res.status(500).json({message:"Internal Server Error"})
     }
-
-    registerA.verifyCode = async (req,res) => {
+}
+ registerA.verifyCode = async (req,res) => {
         try {
             const {verificationCode} = req.body;
             const token = req.cookies.verificaionTokenCookie;
@@ -99,6 +99,5 @@ registerA.register = async (req,res) => {
             return res.status(500).json({message:"Internal Server Error"})
         }
     }
-}
 
 export default registerA;

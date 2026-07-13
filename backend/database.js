@@ -1,5 +1,5 @@
 import mongoose from "mongoose"
-import { config } from "./confg"
+import { config } from "./confg.js"
 
 mongoose.connect(config.db.URI)
 
@@ -14,3 +14,4 @@ connection.on("disconected", ()=>{
 connection.once("error", ()=>{
     console.log(error + "DB connection error")
 })
+

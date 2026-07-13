@@ -8,7 +8,7 @@ CAMPOS:
   timeOut: Date
 */
 
-import mongoose, { Schema, mongoose } from "mongoose";
+import { Schema, mongoose } from "mongoose";
 
 const clientSchema = new mongoose.Schema({
     name: { type: String},
