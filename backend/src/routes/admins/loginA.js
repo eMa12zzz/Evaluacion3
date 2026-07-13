@@ -1,0 +1,8 @@
+import express from "express"
+import loginAdmins from "../../controllers/admins/loginA.js"
+
+const router = express.Router();
+
+router.route("/").post(loginAdmins.login)
+
+export default router;
