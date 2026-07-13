@@ -16,7 +16,6 @@ export const config = {
         user_email: process.env.USER_EMAIL,
         user_password: process.env.USER_PASSWORD
     },
-    cloudinary:{},
     wompi: {
         grant_type: process.env.GRANT_TYPE,
         audience: process.env.AUDIENCE,
